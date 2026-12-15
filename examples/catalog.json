@@ -1,0 +1,17 @@
+{
+  "allowedHosts": ["docs.example", "library.example"],
+  "entries": [
+    {
+      "title": "Network setup guide",
+      "url": "https://docs.example/network/setup",
+      "description": "Get connected and find the right support contact.",
+      "tags": ["getting started", "Wi-Fi"]
+    },
+    {
+      "title": "Library research resources",
+      "url": "https://library.example/research",
+      "description": "Find reference materials and research guides.",
+      "tags": ["research", "reference"]
+    }
+  ]
+}

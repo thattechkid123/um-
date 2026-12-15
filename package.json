@@ -1,0 +1,10 @@
+{
+  "name": "up-site-search",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --check public/app.js && node --test"
+  }
+}
